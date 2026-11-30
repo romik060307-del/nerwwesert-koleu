@@ -1,0 +1,11 @@
+YMOR V3.7.5 – VIDEO PLAYBACK FIX
+
+1. Buka repository GitHub YMOR.
+2. Ganti file Ymor-Android-Project.zip lama dengan file Ymor-Android-Project.zip dari paket ini.
+3. Pertahankan workflow build-apk.yml yang sudah ada. Jangan upload workflow kedua dengan nama berbeda.
+4. Commit perubahan.
+5. Buka Actions dan jalankan workflow Build Ymor APK.
+6. Jika gagal, unduh/copy seluruh bagian log yang memuat `What went wrong` dan `e: file:///...` lalu kirimkan.
+7. Jika berhasil, pasang APK dan uji: putar video YouTube, pindah lagu, biarkan berjalan beberapa menit, lalu pindah audio/video beberapa kali.
+
+Catatan: source ZIP sudah lolos pemeriksaan integritas. Build Gradle belum terverifikasi di lingkungan pembuat karena DNS services.gradle.org tidak tersedia.
